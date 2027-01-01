@@ -41,7 +41,7 @@ jobs:
       - name: Resolve and verify the published engine
         id: plan
         env:
-          ENGINE_REPO: Sanidhya14321/goh
+          ENGINE_REPO: GoHarness-dev/goh
           REQUESTED_TAG: ${{ inputs.engine_tag }}
           GH_TOKEN: ${{ github.token }}
           CHANNEL: ${{ inputs.channel || 'stable' }}
@@ -148,7 +148,7 @@ jobs:
           DESKTOP_UPDATE_PUBLIC_KEY: ${{ vars.DESKTOP_UPDATE_PUBLIC_KEY }}
         run: |
           if [[ "$GITHUB_EVENT_NAME" == schedule ]]; then
-            latest="$(gh release view --repo Sanidhya14321/goh --json tagName --jq '.tagName')"
+            latest="$(gh release view --repo GoHarness-dev/goh --json tagName --jq '.tagName')"
             if [[ "$latest" != "$ENGINE_TAG" ]]; then
               echo "The upstream latest release changed during packaging, from $ENGINE_TAG to $latest." >&2
               exit 1

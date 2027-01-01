@@ -4,7 +4,7 @@ A standalone beta desktop app for GoHarness with a Wails v3 host, one native web
 
 - [Website and benchmarks](https://goh-website-three.vercel.app)
 - [Public downloads](https://goh-website-three.vercel.app/downloads/#desktop)
-- [GoHarness engine and CLI](https://github.com/Sanidhya14321/goh)
+- [GoHarness engine and CLI](https://github.com/GoHarness-dev/goh)
 
 See [engine-version.txt](engine-version.txt) for the verified development engine pin and the Desktop release notes for the engine bundled in a published installer.
 

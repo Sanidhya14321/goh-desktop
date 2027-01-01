@@ -6,7 +6,7 @@ import (
 	"os/exec"
 	"time"
 
-	"github.com/Sanidhya14321/goh-desktop/internal/desktop"
+	"github.com/GoHarness-dev/goh-desktop/internal/desktop"
 )
 
 func readPackageInfo(ctx context.Context, exe string) (desktop.Versions, error) {

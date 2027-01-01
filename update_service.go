@@ -16,7 +16,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/Sanidhya14321/goh-desktop/internal/updates"
+	"github.com/GoHarness-dev/goh-desktop/internal/updates"
 	"github.com/wailsapp/wails/v3/pkg/application"
 	"github.com/wailsapp/wails/v3/pkg/updater"
 )

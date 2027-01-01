@@ -94,7 +94,7 @@ jobs:
         if: inputs.target == 'darwin-universal' || runner.os == 'Windows'
         uses: actions/checkout@v5
         with:
-          repository: Sanidhya14321/goh
+          repository: GoHarness-dev/goh
           ref: ${{ inputs.engine_tag }}
           path: fixture-upstream
           fetch-depth: 0

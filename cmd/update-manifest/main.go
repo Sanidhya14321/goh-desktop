@@ -14,7 +14,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/Sanidhya14321/goh-desktop/internal/updates"
+	"github.com/GoHarness-dev/goh-desktop/internal/updates"
 )
 
 func main() {

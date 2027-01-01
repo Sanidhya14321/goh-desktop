@@ -1,4 +1,4 @@
-module github.com/Sanidhya14321/goh-desktop
+module github.com/GoHarness-dev/goh-desktop
 
 go 1.27.5
 

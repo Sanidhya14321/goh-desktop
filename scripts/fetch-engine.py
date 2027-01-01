@@ -9,7 +9,7 @@ import re
 import subprocess
 import tempfile
 
-REPO = "Sanidhya14321/goh"
+REPO = "GoHarness-dev/goh"
 
 def gh(*args):
     return subprocess.check_output(["gh", *args], text=True)

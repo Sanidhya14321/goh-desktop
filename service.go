@@ -4,7 +4,7 @@ import (
 	"errors"
 	"path/filepath"
 
-	"github.com/Sanidhya14321/goh-desktop/internal/desktop"
+	"github.com/GoHarness-dev/goh-desktop/internal/desktop"
 )
 
 func (s *Service) Versions() (desktop.Versions, error) { return s.host.Versions() }
